@@ -40,7 +40,7 @@ const LandingPage = () => {
   return (
     <div className="font-['Inter',_sans-serif] text-[#2c3e50]">
       <Navbar number="+1(888)XXX-XXXX" />
-       <Dis/>
+       {/* <Dis/> */}
       
       {/* --- HERO & SERVICES SECTION --- */}
       <section

@@ -105,13 +105,13 @@ const FinalExpence = () => {
 
   return (
     <div className="bg-white font-sans text-gray-700 min-h-screen">
-      <Navbar number="+1(888)-XXXXX" number2="8884793353" />
-      <DisclaimerMarquee/>
+      <Navbar number="+1(888)-XXXXX" number2="+1(888)-XXXXX" />
+      {/* <DisclaimerMarquee/> */}
       <div className='absolute z-999 md:hidden fixed top-[100px] w-full h-[100px] bg-white'>
           <div className='text-center mt-7'>
             <h5 className="m-0 p-0 text-md font-medium">Get your free quotes now</h5>
         <a 
-          href="tel:+18886480831" 
+          href="tel:+1(888)-XXXXX" 
           className="m-0 p-2 text-[#2c3e50] transition-all duration-300 hover:text-[#0685B1] font-medium"
         >
           +1(888)XXXXX
