@@ -23,22 +23,22 @@ const Navbar = ({ number, number2 }) => {
             </Link>
           </li>
           <li>
-            <a href="https://www.360holdingquotes.com/#services" className="px-4 py-2 text-[#2c3e50] transition-all duration-300 hover:text-[#058c0c]">
+            <a href="https://www.ucpmquotes.com/#services" className="px-4 py-2 text-[#2c3e50] transition-all duration-300 hover:text-[#058c0c]">
               Services
             </a>
           </li>
           <li>
-            <a href="https://www.360holdingquotes.com/#reviews" className="px-4 py-2 text-[#2c3e50] transition-all duration-300 hover:text-[#058c0c]">
+            <a href="https://www.ucpmquotes.com/#reviews" className="px-4 py-2 text-[#2c3e50] transition-all duration-300 hover:text-[#058c0c]">
               Reviews
             </a>
           </li>
           <li>
-            <a href="https://www.360holdingquotes.com/#faq" className="px-4 py-2 text-[#2c3e50] transition-all duration-300 hover:text-[#058c0c]">
+            <a href="https://www.ucpmquotes.com/#faq" className="px-4 py-2 text-[#2c3e50] transition-all duration-300 hover:text-[#058c0c]">
               FAQ
             </a>
           </li>
           <li>
-            <a href="https://www.360holdingquotes.com/#services" className="ml-[15px] rounded-[5px] bg-[#06b114] px-4 py-2 font-semibold text-white transition-all duration-300 hover:bg-[#058c0c]">
+            <a href="https://www.ucpmquotes.com/#services" className="ml-[15px] rounded-[5px] bg-[#06b114] px-4 py-2 font-semibold text-white transition-all duration-300 hover:bg-[#058c0c]">
               Get a Quote
             </a>
           </li>

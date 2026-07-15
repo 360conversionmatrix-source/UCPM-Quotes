@@ -29,13 +29,13 @@ const Footer = () => {
                 <Link to="/" className="hover:text-[#06b114] transition-colors">Home</Link>
               </li>
               <li>
-                <a href="https://www.360holdingquotes.com/#services" className="hover:text-[#06b114] transition-colors">Get Started</a>
+                <a href="https://www.ucpmquotes.com/#services" className="hover:text-[#06b114] transition-colors">Get Started</a>
               </li>
               <li>
-                <a href="https://www.360holdingquotes.com/#faq" className="hover:text-[#06b114] transition-colors">FAQ</a>
+                <a href="https://www.ucpmquotes.com/#faq" className="hover:text-[#06b114] transition-colors">FAQ</a>
               </li>
               <li>
-                <a href="https://www.360holdingquotes.com/#services" className="hover:text-[#06b114] transition-colors">Contact Us</a>
+                <a href="https://www.ucpmquotes.com/#services" className="hover:text-[#06b114] transition-colors">Contact Us</a>
               </li>
             </ul>
           </div>
@@ -58,7 +58,7 @@ const Footer = () => {
             <h4 className="text-white font-bold uppercase tracking-widest mb-6 text-sm">Follow Us</h4>
             <div className="flex space-x-4">
               <a 
-                href="https://www.facebook.com/profile.php?id=61587297926579" 
+                href="/" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="w-10 h-10 bg-[#06b114] rounded-full flex items-center justify-center hover:bg-[#058c0c] transition-colors"
@@ -69,7 +69,7 @@ const Footer = () => {
                 </svg>
               </a>
               <a 
-                href="https://www.instagram.com/conversionmatrix360official/" 
+                href="/" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="w-10 h-10 bg-[#06b114] rounded-full flex items-center justify-center hover:bg-[#058c0c] transition-colors"
