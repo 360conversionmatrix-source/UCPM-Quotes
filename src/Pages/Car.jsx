@@ -106,7 +106,7 @@ const Car = () => {
   return (
     <div className="bg-white font-sans text-gray-700 min-h-screen">
       <Navbar number="+1(888)-XXXXX" number2="8884793353" />
-      <DisclaimerMarquee/>
+      {/* <DisclaimerMarquee/> */}
       <div className='absolute z-9999 md:hidden fixed top-[100px] w-full h-[100px] bg-white'>
           <div className='text-center mt-7'>
             <h5 className="m-0 p-0 text-md font-medium">Get your free quotes now</h5>
@@ -121,7 +121,7 @@ const Car = () => {
       {/* Header */}
       <header className="relative pt-50 md:pt-24 text-center">
   <img 
-    src="https://res.cloudinary.com/diicgo6ay/image/upload/v1774640803/No-Down-Payment-Car-Insurance_1_f8n94g.png" 
+    src="https://res.cloudinary.com/diicgo6ay/image/upload/v1784129517/car-insurance-discounts-facebook-3885709617_ezk9rs.webp" 
     alt="Auto Insurance Service"
     className="w-full h-[300px] sm:h-[600px] object-cover object-top rounded-lg shadow-md z-0"
   />
@@ -149,30 +149,30 @@ const Car = () => {
             <input 
               type="text" name="first_name" required placeholder="First Name" 
               value={formData.first_name} onChange={handleChange}
-              className="w-full border border-gray-300 p-3 rounded shadow-sm focus:outline-none focus:ring-2 focus:ring-[#0685B1] focus:border-transparent"
+              className="w-full border border-gray-300 p-3 rounded shadow-sm focus:outline-none focus:ring-2 focus:ring-[#06b114] focus:border-transparent"
             />
             
             <input 
               type="text" name="last_name" required placeholder="Last Name" 
               value={formData.last_name} onChange={handleChange}
-              className="w-full border border-gray-300 p-3 rounded shadow-sm focus:outline-none focus:ring-2 focus:ring-[#0685B1] focus:border-transparent"
+              className="w-full border border-gray-300 p-3 rounded shadow-sm focus:outline-none focus:ring-2 focus:ring-[#06b114] focus:border-transparent"
             />
 
             <input 
               type="text" name="Address" required placeholder="Address" 
               value={formData.Address} onChange={handleChange}
-              className="w-full border border-gray-300 p-3 rounded shadow-sm focus:outline-none focus:ring-2 focus:ring-[#0685B1] focus:border-transparent"
+              className="w-full border border-gray-300 p-3 rounded shadow-sm focus:outline-none focus:ring-2 focus:ring-[#06b114] focus:border-transparent"
             />
 
             <input 
               type="text" name="City" required placeholder="City" 
               value={formData.City} onChange={handleChange}
-              className="w-full border border-gray-300 p-3 rounded shadow-sm focus:outline-none focus:ring-2 focus:ring-[#0685B1] focus:border-transparent"
+              className="w-full border border-gray-300 p-3 rounded shadow-sm focus:outline-none focus:ring-2 focus:ring-[#06b114] focus:border-transparent"
             />
 
             <select 
               name="reason" value={formData.reason} onChange={handleChange}
-              className="w-full border border-gray-300 p-3 rounded shadow-sm focus:outline-none focus:ring-2 focus:ring-[#0685B1] focus:border-transparent bg-white"
+              className="w-full border border-gray-300 p-3 rounded shadow-sm focus:outline-none focus:ring-2 focus:ring-[#06b114] focus:border-transparent bg-white"
             >
               <option value="">Select State</option>
               <option value="Alabama">Alabama</option>
@@ -230,19 +230,19 @@ const Car = () => {
             <input 
               type="text" name="zipcode" pattern="^\d{5}(-\d{4})?$" required placeholder="Zip Code" 
               value={formData.zipcode} onChange={handleChange}
-              className="w-full border border-gray-300 p-3 rounded shadow-sm focus:outline-none focus:ring-2 focus:ring-[#0685B1] focus:border-transparent"
+              className="w-full border border-gray-300 p-3 rounded shadow-sm focus:outline-none focus:ring-2 focus:ring-[#06b114] focus:border-transparent"
             />
 
             <input 
               type="tel" name="phone" pattern="[0-9+\-() ]{7,}" placeholder="Phone Number" 
               value={formData.phone} onChange={handleChange}
-              className="w-full border border-gray-300 p-3 rounded shadow-sm focus:outline-none focus:ring-2 focus:ring-[#0685B1] focus:border-transparent"
+              className="w-full border border-gray-300 p-3 rounded shadow-sm focus:outline-none focus:ring-2 focus:ring-[#06b114] focus:border-transparent"
             />
 
             <input 
               type="email" name="email" required placeholder="E-mail" 
               value={formData.email} onChange={handleChange}
-              className="w-full border border-gray-300 p-3 rounded shadow-sm focus:outline-none focus:ring-2 focus:ring-[#0685B1] focus:border-transparent"
+              className="w-full border border-gray-300 p-3 rounded shadow-sm focus:outline-none focus:ring-2 focus:ring-[#06b114] focus:border-transparent"
             />
           </div>
 
@@ -271,7 +271,7 @@ By clicking Submit, I agree to be contacted by Conversion Matrix 360 and its par
             <button 
               type="submit" 
               disabled={isSubmitting}
-              className={`w-full bg-[#0685B1] hover:bg-[#056a8c] text-white font-bold py-4 rounded transition-colors text-xl ${isSubmitting ? 'opacity-70 cursor-not-allowed' : ''}`}
+              className={`w-full bg-[#06b114] hover:bg-[#058c0c] text-white font-bold py-4 rounded transition-colors text-xl ${isSubmitting ? 'opacity-70 cursor-not-allowed' : ''}`}
             >
               {isSubmitting ? 'Submitting...' : 'Submit'}
             </button>

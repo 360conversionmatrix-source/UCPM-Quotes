@@ -20,7 +20,7 @@ const LandingPage = () => {
   );
 
   const services = [
-    { title: "Medicare", icon: "fa-heartbeat", link: "/MedicareForm" },
+    { title: "ACA", icon: "fa-heartbeat", link: "/ACAForm" },
     { title: "Pest Control", icon: "fa-bug", link: "/Pest_control" },
     { title: "Auto Insurance", icon: "fa-car", link: "/Car" },
     { title: "Home Insurance", icon: "fa-home", link: "/Home_insurance" },
@@ -46,7 +46,7 @@ const LandingPage = () => {
       <section
       id="services"
       className="relative flex min-h-[70vh] items-center justify-center 
-      bg-[url('https://res.cloudinary.com/diicgo6ay/image/upload/v1772812473/E109YTF0_1_cji8th_dt9itd.jpg')] 
+      bg-[url('https://res.cloudinary.com/diicgo6ay/image/upload/v1784129943/two-young-business-coworkers-chatting-working-in-finance-job-career-video-2570069320_1_subr0v.jpg')] 
       bg-cover bg-fixed bg-center px-5 py-16 text-center 
       before:absolute before:inset-0 before:bg-[linear-gradient(rgba(255,255,255,0.50),rgba(255,255,255,0.50))] before:z-[1]"
     >
@@ -68,7 +68,7 @@ const LandingPage = () => {
             >
               <div className="flex h-full flex-col items-center justify-center rounded-xl border border-gray-100 bg-white/60 p-5 transition-all duration-300 hover:bg-white hover:shadow-lg md:hover:-translate-y-2">
                 {/* Scaled down icon for mobile fit */}
-                <div className="mb-3 flex h-[50px] w-[50px] items-center justify-center rounded-full bg-[#0685B1] text-xl text-white shadow-md md:h-[60px] md:w-[60px] md:text-2xl">
+                <div className="mb-3 flex h-[50px] w-[50px] items-center justify-center rounded-full bg-[#06b114] text-xl text-white shadow-md md:h-[60px] md:w-[60px] md:text-2xl">
                   <i className={`fas ${service.icon}`}></i>
                 </div>
                 
@@ -93,7 +93,7 @@ const LandingPage = () => {
             { icon: "fa-dollar-sign", title: "Save Time & Money", desc: "We help thousands of consumers save by comparing the latest market rates instantly." }
           ].map((feature, idx) => (
             <div key={idx} className="max-w-[350px] flex-1 min-w-[280px] p-5">
-              <div className="mx-auto mb-5 flex h-[70px] w-[70px] items-center justify-center rounded-full bg-[#f9f9f9] text-3xl text-[#0685B1]">
+              <div className="mx-auto mb-5 flex h-[70px] w-[70px] items-center justify-center rounded-full bg-[#f9f9f9] text-3xl text-[#06b114]">
                 <i className={`fas ${feature.icon}`}></i>
               </div>
               <h3 className="mb-2 text-xl font-bold">{feature.title}</h3>
@@ -121,7 +121,7 @@ const LandingPage = () => {
       {/* --- TESTIMONIALS SECTION --- */}
       <section id="reviews" className="bg-white px-5 py-20 text-center">
         <h2 className="text-3xl font-bold text-[#2c3e50]">Over 50,000 Happy Customers!</h2>
-        <div className="mb-10 text-2xl text-[#0685B1]">★★★★★</div>
+        <div className="mb-10 text-2xl text-[#06b114]">★★★★★</div>
         <div className="flex flex-wrap justify-center gap-5">
           {[
             { author: "Corbin Pope", text: '"Fastest services ever! Easy and quick! I found Reasonable Quotes online, went through the questions, and got the services."' },
@@ -132,7 +132,7 @@ const LandingPage = () => {
             <div key={idx} className="flex w-full max-w-[260px] flex-col rounded-lg border border-[#f0f0f0] bg-white p-8 text-left shadow-sm">
               <p className="mb-5 flex-grow italic text-[#5d6d7e] leading-relaxed">{item.text}</p>
               <div className="mb-5 h-[1px] bg-[#eee]"></div>
-              <p className="font-bold text-[#0685B1]">{item.author}</p>
+              <p className="font-bold text-[#06b114]">{item.author}</p>
             </div>
           ))}
         </div>
@@ -150,7 +150,7 @@ const LandingPage = () => {
                   className="flex w-full items-center justify-between p-6 text-left transition-colors hover:bg-gray-50"
                 >
                   <span className="text-lg font-medium text-slate-700">{faq.q}</span>
-                  <span className={`text-2xl text-[#0685B1] transition-transform duration-300 ${openFaq === idx ? 'rotate-45' : 'rotate-0'}`}>
+                  <span className={`text-2xl text-[#06b114] transition-transform duration-300 ${openFaq === idx ? 'rotate-45' : 'rotate-0'}`}>
                     +
                   </span>
                 </button>

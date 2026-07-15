@@ -12,36 +12,33 @@ const Navbar = ({ number, number2 }) => {
         
         {/* Logo Section */}
         <div className="flex h-[100px] w-[400px] cursor-pointer items-center justify-center text-[1.5rem] font-bold text-[#2c3e50]">
-          <img src={img} alt="Logo" className="h-[60px] w-[60px]" />
-          <span className="ml-2">
-            <span className="text-[#0685B1]">QUOTES</span>
-          </span>
+          <img src={img} alt="Logo" className="h-[60px] w-[150px]" />
         </div>
 
         {/* Navigation Links - Hidden on mobile, flex on md+ */}
         <ul className="hidden list-none items-center justify-center p-5 md:flex">
           <li>
-            <Link to="/" className="px-4 py-2 text-[#2c3e50] transition-all duration-300 hover:text-[#0685B1]">
+            <Link to="/" className="px-4 py-2 text-[#2c3e50] transition-all duration-300 hover:text-[#058c0c]">
               Home
             </Link>
           </li>
           <li>
-            <a href="https://www.360holdingquotes.com/#services" className="px-4 py-2 text-[#2c3e50] transition-all duration-300 hover:text-[#0685B1]">
+            <a href="https://www.360holdingquotes.com/#services" className="px-4 py-2 text-[#2c3e50] transition-all duration-300 hover:text-[#058c0c]">
               Services
             </a>
           </li>
           <li>
-            <a href="https://www.360holdingquotes.com/#reviews" className="px-4 py-2 text-[#2c3e50] transition-all duration-300 hover:text-[#0685B1]">
+            <a href="https://www.360holdingquotes.com/#reviews" className="px-4 py-2 text-[#2c3e50] transition-all duration-300 hover:text-[#058c0c]">
               Reviews
             </a>
           </li>
           <li>
-            <a href="https://www.360holdingquotes.com/#faq" className="px-4 py-2 text-[#2c3e50] transition-all duration-300 hover:text-[#0685B1]">
+            <a href="https://www.360holdingquotes.com/#faq" className="px-4 py-2 text-[#2c3e50] transition-all duration-300 hover:text-[#058c0c]">
               FAQ
             </a>
           </li>
           <li>
-            <a href="https://www.360holdingquotes.com/#services" className="ml-[15px] rounded-[5px] bg-[#0685B1] px-4 py-2 font-semibold text-white transition-all duration-300 hover:bg-[#056a8c]">
+            <a href="https://www.360holdingquotes.com/#services" className="ml-[15px] rounded-[5px] bg-[#06b114] px-4 py-2 font-semibold text-white transition-all duration-300 hover:bg-[#058c0c]">
               Get a Quote
             </a>
           </li>
@@ -53,9 +50,9 @@ const Navbar = ({ number, number2 }) => {
         
         {/* Wrapped button in a 'tel:' anchor tag to trigger native dialing */}
         <a href={`tel:${number}`} className="block decoration-transparent">
-          <button className="relative flex rounded-full items-center gap-3 bg-[#0685B1] cursor-pointer hover:bg-[#066483] text-white font-semibold px-6 py-3  shadow-md transition duration-300 animate-[heartbeat_1.5s_ease-in-out_infinite]">
+          <button className="relative flex rounded-full items-center gap-3 bg-[#06b114] cursor-pointer hover:bg-[#058c0c] text-white font-semibold px-6 py-3  shadow-md transition duration-300 animate-[heartbeat_1.5s_ease-in-out_infinite]">
             {/* Headset Icon */}
-            <span className="absolute inset-0 m-auto w-42 h-14 rounded-full bg-[#0685B1] animate-ping" />
+            <span className="absolute inset-0 m-auto w-42 h-14 rounded-full bg-[#06b114] animate-ping" />
             <svg xmlns="http://www.w3.org/2000/svg" 
                  fill="none" viewBox="0 0 24 24" 
                  strokeWidth={1.5} stroke="currentColor" 

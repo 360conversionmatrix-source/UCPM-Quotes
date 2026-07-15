@@ -9,6 +9,7 @@ import Footer from './Components/common/Footer';
 import FinalExpence from './Pages/Final_Expence';
 import PrivacyComponent from './Pages/Privacy'
 import TermsAndConditionsComponent from './Pages/Terms'
+import ACAForm from './Pages/ACA'
 function App() {
   return (
     <div>
@@ -19,7 +20,8 @@ function App() {
       {/* Routing--> */}
       <Routes>
         <Route path="/" element={<LandingPage />} />
-        <Route path="/MedicareForm" element={<MedicareForm/>}/>
+        {/* <Route path="/MedicareForm" element={<MedicareForm/>}/> */}
+        <Route path="/ACAForm" element={<ACAForm/>}/>
         <Route path="/Pest_control" element={<PestControlForm/>}/>
         <Route path="/Home_insurance" element={<Home_insurance/>}/>
         <Route path="/Car" element={<Car/>}/>

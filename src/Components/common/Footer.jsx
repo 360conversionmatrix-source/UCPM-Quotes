@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import img from '../../../public/Create_a_full-size_l-removebg-preview.png';
+import img from '../../../public/Tab_logo.png';
 
 const Footer = () => {
   return (
@@ -11,13 +11,12 @@ const Footer = () => {
           {/* Brand/Logo Section */}
           <div className="space-y-4">
             <div className="flex items-center space-x-2">
-              <div className="w-8 h-8 rounded-full flex items-center justify-center font-bold text-white text-xl italic">
-                <img src={img} alt="Logo" className="w-full h-full object-contain" />
+              <div className=" rounded-full flex items-center justify-center font-bold text-white text-xl italic">
+                <img src={img} alt="Logo" className="w-[100px] h-[50px] object-contain" />
               </div>
-              <span className="text-sm font-semibold uppercase tracking-wider text-gray-400">Quotes</span>
             </div>
             <div className="text-gray-300 text-sm leading-relaxed">
-              <p>©2025 Conversion Matrix 360.</p>
+              <p>©2025 UCPM Quotes.</p>
               <p>All Rights Reserved.</p>
             </div>
           </div>
@@ -27,16 +26,16 @@ const Footer = () => {
             <h4 className="text-white font-bold uppercase tracking-widest mb-6 text-sm">Features</h4>
             <ul className="space-y-4 text-gray-300 text-sm">
               <li>
-                <Link to="/" className="hover:text-[#0685B1] transition-colors">Home</Link>
+                <Link to="/" className="hover:text-[#06b114] transition-colors">Home</Link>
               </li>
               <li>
-                <a href="https://www.360holdingquotes.com/#services" className="hover:text-[#0685B1] transition-colors">Get Started</a>
+                <a href="https://www.360holdingquotes.com/#services" className="hover:text-[#06b114] transition-colors">Get Started</a>
               </li>
               <li>
-                <a href="https://www.360holdingquotes.com/#faq" className="hover:text-[#0685B1] transition-colors">FAQ</a>
+                <a href="https://www.360holdingquotes.com/#faq" className="hover:text-[#06b114] transition-colors">FAQ</a>
               </li>
               <li>
-                <a href="https://www.360holdingquotes.com/#services" className="hover:text-[#0685B1] transition-colors">Contact Us</a>
+                <a href="https://www.360holdingquotes.com/#services" className="hover:text-[#06b114] transition-colors">Contact Us</a>
               </li>
             </ul>
           </div>
@@ -46,10 +45,10 @@ const Footer = () => {
             <h4 className="text-white font-bold uppercase tracking-widest mb-6 text-sm">Company</h4>
             <ul className="space-y-4 text-gray-300 text-sm">
               <li>
-                <Link to="/privacy-policy" className="hover:text-[#0685B1] transition-colors">Privacy Policy</Link>
+                <Link to="/privacy-policy" className="hover:text-[#06b114] transition-colors">Privacy Policy</Link>
               </li>
               <li>
-                <Link to="/terms-and-conditions" className="hover:text-[#0685B1] transition-colors">Terms and Conditions</Link>
+                <Link to="/terms-and-conditions" className="hover:text-[#06b114] transition-colors">Terms and Conditions</Link>
               </li>
             </ul>
           </div>
@@ -62,7 +61,7 @@ const Footer = () => {
                 href="https://www.facebook.com/profile.php?id=61587297926579" 
                 target="_blank" 
                 rel="noopener noreferrer"
-                className="w-10 h-10 bg-[#0685B1] rounded-full flex items-center justify-center hover:bg-[#056a8c] transition-colors"
+                className="w-10 h-10 bg-[#06b114] rounded-full flex items-center justify-center hover:bg-[#058c0c] transition-colors"
                 aria-label="Facebook"
               >
                 <svg className="w-5 h-5 fill-white" viewBox="0 0 24 24">
@@ -73,7 +72,7 @@ const Footer = () => {
                 href="https://www.instagram.com/conversionmatrix360official/" 
                 target="_blank" 
                 rel="noopener noreferrer"
-                className="w-10 h-10 bg-[#0685B1] rounded-full flex items-center justify-center hover:bg-[#056a8c] transition-colors"
+                className="w-10 h-10 bg-[#06b114] rounded-full flex items-center justify-center hover:bg-[#058c0c] transition-colors"
                 aria-label="Instagram"
               >
                 <svg className="w-5 h-5 fill-white" viewBox="0 0 24 24">
